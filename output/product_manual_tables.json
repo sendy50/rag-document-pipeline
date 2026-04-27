@@ -1,0 +1,32 @@
+[
+  {
+    "headers": [
+      "Component",
+      "Minimum",
+      "Recommended"
+    ],
+    "rows": [
+      {
+        "Component": "OS",
+        "Minimum": "Ubuntu 20.04 / Windows 10",
+        "Recommended": "Ubuntu 22.04 / Windows 11"
+      },
+      {
+        "Component": "RAM",
+        "Minimum": "4 GB",
+        "Recommended": "16 GB"
+      },
+      {
+        "Component": "Disk",
+        "Minimum": "20 GB free",
+        "Recommended": "100 GB SSD"
+      },
+      {
+        "Component": "Network",
+        "Minimum": "10 Mbps",
+        "Recommended": "1 Gbps"
+      }
+    ],
+    "markdown": "| Component | Minimum | Recommended |\n| --- | --- | --- |\n| OS | Ubuntu 20.04 / Windows 10 | Ubuntu 22.04 / Windows 11 |\n| RAM | 4 GB | 16 GB |\n| Disk | 20 GB free | 100 GB SSD |\n| Network | 10 Mbps | 1 Gbps |"
+  }
+]
